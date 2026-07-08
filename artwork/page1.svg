@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754" role="img" aria-labelledby="title desc">
+  <title id="title">片寄ゆら 漫画1ページ目</title>
+  <desc id="desc">片寄ゆらがカフェの閉店後、七夕の星空と短冊に導かれて小さな願いを見つける、5コマ構成の漫画ページ。</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18244f"/>
+      <stop offset="1" stop-color="#5e91bd"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5fdff"/>
+      <stop offset="1" stop-color="#74c9ed"/>
+    </linearGradient>
+    <style>
+      .page{fill:#fff9ef}.panel{fill:#fffdf7;stroke:#171b33;stroke-width:8}.ink{stroke:#171b33;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.thin{stroke:#171b33;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.txt{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif CJK JP',serif;fill:#171b33}.cap{font-size:30px;letter-spacing:2px}.sfx{font-size:54px;font-weight:700;letter-spacing:4px}.bubble{fill:#fff;stroke:#171b33;stroke-width:5}.screen{fill:#171b33;opacity:.08}.yura-skin{fill:#ffe9df}.mint{fill:#bff4df}.rose{fill:#d95586}.pants{fill:#4274a8}
+    </style>
+  </defs>
+
+  <rect width="1240" height="1754" fill="#ead6df"/>
+  <rect x="50" y="50" width="1140" height="1654" rx="14" class="page" stroke="#171b33" stroke-width="6"/>
+
+  <!-- Panel 1: establishing shot -->
+  <g id="panel-1" transform="translate(90 90)">
+    <rect width="1060" height="360" class="panel"/>
+    <rect x="0" y="0" width="1060" height="360" fill="url(#night)" clip-path="inset(4 round 0)"/>
+    <g fill="#fff6bb">
+      <circle cx="105" cy="58" r="4"/><circle cx="235" cy="110" r="3"/><circle cx="872" cy="70" r="4"/><circle cx="962" cy="140" r="3"/>
+      <path d="M560 42 l11 28 28 11 -28 11 -11 28 -11-28 -28-11 28-11z"/>
+      <path d="M742 142 l7 18 18 7 -18 7 -7 18 -7-18 -18-7 18-7z"/>
+    </g>
+    <path d="M30 282 H1030" class="ink"/>
+    <path d="M180 280 V146 h442 v134" fill="#ffeccf" class="ink"/>
+    <path d="M142 160 h520 l-54-74 H196 Z" fill="#d95586" class="ink"/>
+    <rect x="238" y="194" width="125" height="86" fill="#fff7b2" class="thin"/>
+    <rect x="423" y="190" width="112" height="90" fill="#fff7b2" class="thin"/>
+    <text x="260" y="135" class="txt cap">星待ちカフェ</text>
+    <rect x="744" y="198" width="54" height="128" fill="#6fc7a8" class="ink"/>
+    <rect x="812" y="170" width="54" height="156" fill="#8cd8bd" class="ink"/>
+    <text x="42" y="64" class="txt cap">七月七日、閉店後。</text>
+    <text x="856" y="300" class="txt sfx">きら</text>
+  </g>
+
+  <!-- Panel 2: Yura locks the cafe -->
+  <g id="panel-2" transform="translate(90 490)">
+    <rect width="505" height="455" class="panel"/>
+    <rect x="4" y="4" width="497" height="447" fill="#fff4e5"/>
+    <path d="M0 348 H505" class="ink"/>
+    <rect x="40" y="86" width="184" height="258" fill="#ffe7c2" class="ink"/>
+    <rect x="82" y="126" width="100" height="122" fill="#b4e9ff" class="thin"/>
+    <path d="M228 348 C248 250 245 168 310 120 C372 76 454 108 462 190 C470 275 430 330 420 348 Z" fill="#e5fdff" class="ink"/>
+    <ellipse cx="362" cy="188" rx="68" ry="78" class="yura-skin ink"/>
+    <path d="M294 172 C340 150 374 114 397 86 C420 142 450 158 466 166 C446 86 362 56 302 104 C274 126 262 154 294 172 Z" fill="url(#hair)" class="ink"/>
+    <path d="M304 94 C344 46 432 48 468 90 C424 70 356 68 304 94 Z" class="rose ink"/>
+    <circle cx="424" cy="92" r="16" fill="#ffadc8" class="thin"/>
+    <circle cx="340" cy="190" r="9" fill="#38bad4"/><circle cx="388" cy="190" r="9" fill="#38bad4"/>
+    <path d="M348 232 C368 246 390 240 400 224" fill="none" class="thin"/>
+    <path d="M292 266 h140 l34 160 H258 Z" class="mint ink"/>
+    <path d="M285 318 C330 342 405 340 450 316 l10 82 C402 428 322 426 265 398 Z" class="rose ink"/>
+    <path d="M306 424 l-10 28 M420 424 l18 28" class="pants ink"/>
+    <path d="M250 300 C208 312 172 310 140 292" fill="none" class="ink"/>
+    <text x="48" y="406" class="txt sfx">カチャ</text>
+    <path d="M285 52 h192 a30 30 0 0 1 30 30 v78 a30 30 0 0 1-30 30 h-118 l-54 45 14-45 h-44 a30 30 0 0 1-30-30 V82 a30 30 0 0 1 30-30z" class="bubble"/>
+    <text x="313" y="112" class="txt cap">今日も</text>
+    <text x="313" y="153" class="txt cap">おつかれさま</text>
+  </g>
+
+  <!-- Panel 3: the tanzaku moves -->
+  <g id="panel-3" transform="translate(635 490)">
+    <rect width="515" height="455" class="panel"/>
+    <rect x="4" y="4" width="507" height="447" fill="#eefbff"/>
+    <path d="M0 352 H515" class="ink"/>
+    <path d="M120 354 C126 250 164 154 262 90" fill="none" class="ink"/>
+    <path d="M260 92 C210 188 266 234 220 334" fill="none" class="thin"/>
+    <g fill="#9bd8bd" stroke="#171b33" stroke-width="4">
+      <path d="M262 96 C290 82 322 76 352 88 C330 116 296 124 262 96z"/>
+      <path d="M212 172 C176 156 144 154 114 174 C146 200 182 204 212 172z"/>
+      <path d="M246 242 C286 224 330 228 360 256 C318 276 280 274 246 242z"/>
+    </g>
+    <path d="M326 150 l78 28 -42 122 -78-28z" fill="#fff6b0" class="ink"/>
+    <line x1="360" y1="162" x2="396" y2="92" class="thin"/>
+    <text x="319" y="228" class="txt cap" transform="rotate(18 319 228)">願い</text>
+    <text x="72" y="80" class="txt sfx">ひら…</text>
+    <path d="M64 358 C116 390 190 392 242 364" fill="none" class="thin"/>
+    <path d="M354 356 h120 a28 28 0 0 1 28 28 v24 a28 28 0 0 1-28 28 h-120 a28 28 0 0 1-28-28 v-24 a28 28 0 0 1 28-28z" class="bubble"/>
+    <text x="374" y="407" class="txt cap">……あれ？</text>
+  </g>
+
+  <!-- Panel 4: close-up -->
+  <g id="panel-4" transform="translate(90 985)">
+    <rect width="690" height="520" class="panel"/>
+    <rect x="4" y="4" width="682" height="512" fill="#f8feff"/>
+    <path d="M74 520 C92 340 92 190 210 100 C346 -2 572 48 642 214 C690 330 650 442 610 520 Z" fill="url(#hair)" class="ink"/>
+    <ellipse cx="350" cy="262" rx="172" ry="190" class="yura-skin ink"/>
+    <path d="M166 206 C266 180 344 112 402 38 C434 142 520 194 606 214 C564 70 398 -10 244 70 C168 112 134 166 166 206 Z" fill="url(#hair)" class="ink"/>
+    <path d="M184 78 C246 4 454 10 540 86 C424 50 292 42 184 78 Z" class="rose ink"/>
+    <path d="M520 94 c42-40 106-18 108 38 c-50 12-84 4-108-38z" fill="#ff9dbc" class="ink"/>
+    <circle cx="568" cy="96" r="25" fill="#ffd1dc" class="thin"/>
+    <ellipse cx="292" cy="262" rx="34" ry="54" fill="#44c5df" class="ink"/>
+    <ellipse cx="426" cy="262" rx="34" ry="54" fill="#44c5df" class="ink"/>
+    <circle cx="280" cy="244" r="10" fill="#fff"/><circle cx="414" cy="244" r="10" fill="#fff"/>
+    <path d="M318 356 C354 382 404 376 434 344" fill="none" class="ink"/>
+    <path d="M218 334 C190 354 158 354 132 332" fill="none" class="thin" opacity=".5"/>
+    <path d="M494 334 C522 354 554 354 580 332" fill="none" class="thin" opacity=".5"/>
+    <path d="M492 34 h152 a30 30 0 0 1 30 30 v118 a30 30 0 0 1-30 30 h-36 l10 48 -52-48 h-74 a30 30 0 0 1-30-30 V64 a30 30 0 0 1 30-30z" class="bubble"/>
+    <text x="516" y="92" class="txt cap">きれい…</text>
+    <text x="516" y="136" class="txt cap">星が</text>
+    <text x="516" y="180" class="txt cap">降ってる</text>
+  </g>
+
+  <!-- Panel 5: page turn hook -->
+  <g id="panel-5" transform="translate(820 985)">
+    <rect width="330" height="520" class="panel"/>
+    <rect x="4" y="4" width="322" height="512" fill="url(#night)"/>
+    <g fill="#fff6bb">
+      <path d="M72 80 l9 24 24 9 -24 9 -9 24 -9-24 -24-9 24-9z"/>
+      <circle cx="228" cy="70" r="4"/><circle cx="274" cy="170" r="3"/><circle cx="82" cy="260" r="3"/>
+    </g>
+    <path d="M126 124 l94 34 -70 246 -94-34z" fill="#fff8b8" class="ink"/>
+    <line x1="174" y1="140" x2="212" y2="52" class="thin" stroke="#fff"/>
+    <text x="112" y="226" class="txt cap" transform="rotate(16 112 226)">会いたい</text>
+    <text x="98" y="280" class="txt cap" transform="rotate(16 98 280)">人が</text>
+    <text x="88" y="334" class="txt cap" transform="rotate(16 88 334)">います</text>
+    <path d="M34 430 h260 a26 26 0 0 1 26 26 v34 a26 26 0 0 1-26 26 H34 a26 26 0 0 1-26-26 v-34 a26 26 0 0 1 26-26z" class="bubble"/>
+    <text x="58" y="482" class="txt cap">この短冊、だれの…？</text>
+  </g>
+
+  <g id="caption" transform="translate(90 1532)">
+    <rect width="1060" height="118" rx="18" fill="#fff" stroke="#171b33" stroke-width="6"/>
+    <text x="38" y="50" class="txt cap">片寄ゆら、二十代前半。甘いものとコーヒーと、きれいな景色が好き。</text>
+    <text x="38" y="92" class="txt cap">七夕の夜、彼女の小さな帰り道が、少しだけ特別な物語に変わる。</text>
+  </g>
+</svg>
